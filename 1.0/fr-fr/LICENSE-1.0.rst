@@ -2,7 +2,6 @@
 Licence Publique Progmasoft Sans Droits, Version 1.0 (PMP-NRL 1.0)
 ==================================================================
 
-:Metadata: Identifiant SPDX : LicenseRef-PMP-NRL-1.0
 :Metadata: URL canonique : https://license.progmasoft.com/pmp-nrl/1.0
 
 .. note::
