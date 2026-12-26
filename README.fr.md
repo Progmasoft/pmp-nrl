@@ -15,7 +15,7 @@ Fait partie de **PMP Licenses** (Licences Publiques Progmasoft).
 
 | Langue | Formats | Préfixe URL de stockage |
 | --- | --- | --- |
-| `en-US` (canonique) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://storage.progmasoft.com/license/en-us/pmp-nrl/1.0/` |
-| `fr-FR` (traduction officielle) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://storage.progmasoft.com/license/fr-fr/pmp-nrl/1.0/` |
+| `en-US` (canonique) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://progmasoft.github.io/pmp-nrl/` |
+| `fr-FR` (traduction officielle) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://progmasoft.github.io/pmp-nrl/fr-fr/` |
 
 Voir [README.md](README.md) pour la présentation en anglais.
